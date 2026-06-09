@@ -1,0 +1,19 @@
+{
+  "name": "agentforge-bundle-af-qa-test-automation",
+  "version": "13.0.0",
+  "description": "Editorial \"AF QA & Test Automation\" bundle for Claude Code from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "bundle",
+    "af-qa-test-automation",
+    "agentforge-skills"
+  ]
+}

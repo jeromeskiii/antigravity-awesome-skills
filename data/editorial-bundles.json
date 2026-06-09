@@ -732,11 +732,11 @@
       ]
     },
     {
-      "id": "aas-web-app-builder",
-      "name": "AAS Web App Builder",
+      "id": "af-web-app-builder",
+      "name": "AF Web App Builder",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🌐",
-      "tagline": "The \"AAS Web App Builder\" Plugin",
+      "tagline": "The \"AF Web App Builder\" Plugin",
       "audience": "Frontend and full-stack developers shipping modern web apps.",
       "description": "High-demand workflow with a coherent path from UI design to React/Next.js implementation, forms, Tailwind, and SEO.",
       "skills": [
@@ -780,11 +780,11 @@
       "why": ""
     },
     {
-      "id": "aas-product-design-studio",
-      "name": "AAS Product Design Studio",
+      "id": "af-product-design-studio",
+      "name": "AF Product Design Studio",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🎨",
-      "tagline": "The \"AAS Product Design Studio\" Plugin",
+      "tagline": "The \"AF Product Design Studio\" Plugin",
       "audience": "Builders who want richer UI, brand, portfolio, and visual product work.",
       "description": "Turns design from a generic skill category into a strong plugin proposition with visual direction, responsive UI, motion, and asset creation.",
       "skills": [
@@ -824,11 +824,11 @@
       "why": ""
     },
     {
-      "id": "aas-security-engineer",
-      "name": "AAS Security Engineer",
+      "id": "af-security-engineer",
+      "name": "AF Security Engineer",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🛡️",
-      "tagline": "The \"AAS Security Engineer\" Plugin",
+      "tagline": "The \"AF Security Engineer\" Plugin",
       "audience": "Authorized security testing, audit, and hardening teams.",
       "description": "Security has enough depth in the catalog to deserve a standalone plugin with explicit authorized-use boundaries and testing workflows.",
       "skills": [
@@ -872,11 +872,11 @@
       "why": ""
     },
     {
-      "id": "aas-secure-app-builder",
-      "name": "AAS Secure App Builder",
+      "id": "af-secure-app-builder",
+      "name": "AF Secure App Builder",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🔐",
-      "tagline": "The \"AAS Secure App Builder\" Plugin",
+      "tagline": "The \"AF Secure App Builder\" Plugin",
       "audience": "Application developers who want security embedded while building features.",
       "description": "Separates defensive implementation from offensive assessment, making a safer and clearer plugin for product engineering teams.",
       "skills": [
@@ -916,11 +916,11 @@
       "why": ""
     },
     {
-      "id": "aas-documents-presentations",
-      "name": "AAS Documents & Presentations",
+      "id": "af-documents-presentations",
+      "name": "AF Documents & Presentations",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "📄",
-      "tagline": "The \"AAS Documents & Presentations\" Plugin",
+      "tagline": "The \"AF Documents & Presentations\" Plugin",
       "audience": "Users creating, editing, converting, and automating office documents.",
       "description": "Combines the strongest file-format skills into a concrete productivity plugin that can be extended with app integrations.",
       "skills": [
@@ -960,11 +960,11 @@
       "why": ""
     },
     {
-      "id": "aas-data-analytics",
-      "name": "AAS Data Analytics",
+      "id": "af-data-analytics",
+      "name": "AF Data Analytics",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "📊",
-      "tagline": "The \"AAS Data Analytics\" Plugin",
+      "tagline": "The \"AF Data Analytics\" Plugin",
       "audience": "Operators, analysts, and builders working with product analytics, SQL, dashboards, and experiments.",
       "description": "Data work benefits from a repeatable toolchain: tracking, SQL, Postgres, dbt, dashboards, visualization, and experimentation.",
       "skills": [
@@ -1004,11 +1004,11 @@
       "why": ""
     },
     {
-      "id": "aas-agent-mcp-builder",
-      "name": "AAS Agent & MCP Builder",
+      "id": "af-agent-mcp-builder",
+      "name": "AF Agent & MCP Builder",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🤖",
-      "tagline": "The \"AAS Agent & MCP Builder\" Plugin",
+      "tagline": "The \"AF Agent & MCP Builder\" Plugin",
       "audience": "Developers building agentic apps, MCP tools, RAG systems, and evaluation loops.",
       "description": "Maps directly to Codex's plugin model because it can grow from skills into MCP server configuration and app/tool integrations.",
       "skills": [
@@ -1052,11 +1052,11 @@
       "why": ""
     },
     {
-      "id": "aas-oss-maintainer",
-      "name": "AAS OSS Maintainer",
+      "id": "af-oss-maintainer",
+      "name": "AF OSS Maintainer",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🧰",
-      "tagline": "The \"AAS OSS Maintainer\" Plugin",
+      "tagline": "The \"AF OSS Maintainer\" Plugin",
       "audience": "Open-source maintainers managing PRs, releases, reviews, and contributor handoffs.",
       "description": "This is one of the most agent-native plugin opportunities: it packages repeatable repo work around review, release, changelog, and GitHub workflows.",
       "skills": [
@@ -1104,11 +1104,11 @@
       "why": ""
     },
     {
-      "id": "aas-qa-test-automation",
-      "name": "AAS QA & Test Automation",
+      "id": "af-qa-test-automation",
+      "name": "AF QA & Test Automation",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "🧪",
-      "tagline": "The \"AAS QA & Test Automation\" Plugin",
+      "tagline": "The \"AF QA & Test Automation\" Plugin",
       "audience": "Engineers and QA teams writing, debugging, and stabilizing test suites.",
       "description": "Testing is a natural plugin because users need a workflow, not a single skill: plan tests, automate browsers, debug failures, and fix regressions.",
       "skills": [
@@ -1152,11 +1152,11 @@
       "why": ""
     },
     {
-      "id": "aas-devops-cloud",
-      "name": "AAS DevOps & Cloud",
+      "id": "af-devops-cloud",
+      "name": "AF DevOps & Cloud",
       "group": "⭐ Specialized Product Plugins",
       "emoji": "☁️",
-      "tagline": "The \"AAS DevOps & Cloud\" Plugin",
+      "tagline": "The \"AF DevOps & Cloud\" Plugin",
       "audience": "Teams shipping infrastructure, deployments, and operational workflows.",
       "description": "Strong plugin candidate because it combines deterministic scripts, cloud patterns, deployment safety, and incident workflows.",
       "skills": [
@@ -1200,11 +1200,11 @@
       "why": ""
     },
     {
-      "id": "aas-marketing-seo-growth",
-      "name": "AAS Marketing, SEO & Growth",
+      "id": "af-marketing-seo-growth",
+      "name": "AF Marketing, SEO & Growth",
       "group": "🧩 Specialized Product Plugins - Next Wave",
       "emoji": "📈",
-      "tagline": "The \"AAS Marketing, SEO & Growth\" Plugin",
+      "tagline": "The \"AF Marketing, SEO & Growth\" Plugin",
       "audience": "Founders and growth teams creating content, SEO systems, experiments, and email campaigns.",
       "description": "A clearer proposition than many separate marketing skills: plan, write, measure, test, and improve acquisition work.",
       "skills": [
@@ -1248,11 +1248,11 @@
       "why": ""
     },
     {
-      "id": "aas-automation-builder",
-      "name": "AAS Automation Builder",
+      "id": "af-automation-builder",
+      "name": "AF Automation Builder",
       "group": "🧩 Specialized Product Plugins - Next Wave",
       "emoji": "⚙️",
-      "tagline": "The \"AAS Automation Builder\" Plugin",
+      "tagline": "The \"AF Automation Builder\" Plugin",
       "audience": "Teams designing reliable automations across tools, data stores, and communication platforms.",
       "description": "Works best as a plugin because app connectors and MCP configuration can turn instructions into live workflows.",
       "skills": [
@@ -1292,11 +1292,11 @@
       "why": ""
     },
     {
-      "id": "aas-observability-ir",
-      "name": "AAS Observability IR",
+      "id": "af-observability-ir",
+      "name": "AF Observability IR",
       "group": "🧩 Specialized Product Plugins - Next Wave",
       "emoji": "📡",
-      "tagline": "The \"AAS Observability IR\" Plugin",
+      "tagline": "The \"AF Observability IR\" Plugin",
       "audience": "Engineering teams monitoring systems, debugging production issues, and writing postmortems.",
       "description": "Operational work needs consistent procedure and proof gates, making it more plugin-worthy than isolated observability prompts.",
       "skills": [
@@ -1336,11 +1336,11 @@
       "why": ""
     },
     {
-      "id": "aas-python-api-builder",
-      "name": "AAS Python API Builder",
+      "id": "af-python-api-builder",
+      "name": "AF Python API Builder",
       "group": "🧩 Specialized Product Plugins - Next Wave",
       "emoji": "🐍",
-      "tagline": "The \"AAS Python API Builder\" Plugin",
+      "tagline": "The \"AF Python API Builder\" Plugin",
       "audience": "Python developers building APIs, services, and tests.",
       "description": "A language-specialized plugin is useful when it bundles framework guidance, async patterns, testing, and API design together.",
       "skills": [
@@ -1380,11 +1380,11 @@
       "why": ""
     },
     {
-      "id": "aas-mobile-app-builder",
-      "name": "AAS Mobile App Builder",
+      "id": "af-mobile-app-builder",
+      "name": "AF Mobile App Builder",
       "group": "🧩 Specialized Product Plugins - Next Wave",
       "emoji": "📱",
-      "tagline": "The \"AAS Mobile App Builder\" Plugin",
+      "tagline": "The \"AF Mobile App Builder\" Plugin",
       "audience": "Mobile teams shipping Expo, React Native, Flutter, and iOS apps.",
       "description": "Mobile development has a full lifecycle in the catalog: architecture, Expo routes, distribution, CI, native platforms, and store optimization.",
       "skills": [

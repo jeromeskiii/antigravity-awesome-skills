@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-secure-app-builder",
+  "version": "13.0.0",
+  "description": "Install the \"AF Secure App Builder\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-secure-app-builder",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF Secure App Builder",
+    "shortDescription": "Specialized Product Plugins · 8 curated skills",
+    "longDescription": "Application developers who want security embedded while building features. Covers API Security Best Practices, Auth Implementation Patterns, and 6 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}

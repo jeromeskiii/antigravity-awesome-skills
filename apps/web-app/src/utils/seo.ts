@@ -3,24 +3,24 @@ import { getAbsolutePublicAssetUrl } from './publicAssetUrls';
 
 export const DEFAULT_TOP_SKILL_COUNT = 40;
 export const DEFAULT_SOCIAL_IMAGE = 'social-card.svg';
-const SITE_NAME = 'Antigravity Awesome Skills';
-const REPOSITORY_URL = 'https://github.com/sickn33/antigravity-awesome-skills';
-const HOSTED_CATALOG_URL = 'https://sickn33.github.io/antigravity-awesome-skills/';
+const SITE_NAME = 'AgentForge Skills';
+const REPOSITORY_URL = 'https://github.com/sickn33/agentforge-skills';
+const HOSTED_CATALOG_URL = 'https://sickn33.github.io/agentforge-skills/';
 const FAQ_ITEMS = [
   {
-    question: 'What is Antigravity Awesome Skills?',
+    question: 'What is AgentForge Skills?',
     answer:
-      'Antigravity Awesome Skills is an installable GitHub library of 1,525+ reusable SKILL.md playbooks for AI coding assistants. It supports Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and related hosts through direct skill installs, specialized plugins, bundles, workflows, and a searchable catalog.',
+      'AgentForge Skills is an installable GitHub library of 1,525+ reusable SKILL.md playbooks for AI coding assistants. It supports Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and related hosts through direct skill installs, specialized plugins, bundles, workflows, and a searchable catalog.',
   },
   {
-    question: 'How do I install Antigravity Awesome Skills?',
+    question: 'How do I install AgentForge Skills?',
     answer:
-      'Install the library with npx antigravity-awesome-skills. Use tool-specific flags such as --codex, --cursor, --gemini, --claude, or --antigravity when you want the installer to target a specific skills directory already used by your assistant runtime.',
+      'Install the library with npx agentforge-skills. Use tool-specific flags such as --codex, --cursor, --gemini, --claude, or --antigravity when you want the installer to target a specific skills directory already used by your assistant runtime.',
   },
   {
-    question: 'What are AAS specialized plugins?',
+    question: 'What are AF specialized plugins?',
     answer:
-      'AAS specialized plugins are focused, domain-specific distributions of the skill library. They package relevant skills for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, and agent or MCP work so users can start with the right surface instead of activating the entire catalog.',
+      'AF specialized plugins are focused, domain-specific distributions of the skill library. They package relevant skills for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, and agent or MCP work so users can start with the right surface instead of activating the entire catalog.',
   },
   {
     question: 'What is the difference between skills and MCP tools?',
@@ -86,8 +86,8 @@ function buildOrganizationSchema(): Record<string, unknown> {
     name: SITE_NAME,
     url: REPOSITORY_URL,
     sameAs: [
-      'https://x.com/AASkills_',
-      'https://www.npmjs.com/package/antigravity-awesome-skills',
+      'https://x.com/AgentForge_',
+      'https://www.npmjs.com/package/agentforge-skills',
       HOSTED_CATALOG_URL,
     ],
     brand: {
@@ -127,7 +127,7 @@ function buildSoftwareSourceCodeSchema(canonicalUrl: string, visibleCount: numbe
     sameAs: [
       canonicalUrl,
       HOSTED_CATALOG_URL,
-      'https://www.npmjs.com/package/antigravity-awesome-skills',
+      'https://www.npmjs.com/package/agentforge-skills',
     ],
     mainEntityOfPage: canonicalUrl,
     codeRepository: REPOSITORY_URL,
@@ -320,8 +320,8 @@ export function buildHomeMeta(skillCount: number): SeoMeta {
   const visibleCount = Math.max(skillCount, 0);
   const visibleCountLabel = visibleCount > 0 ? `${visibleCount.toLocaleString('en-US')}+` : '';
   const title = visibleCount > 0
-    ? `Antigravity Awesome Skills | ${visibleCountLabel} AI coding skills and plugins`
-    : 'Antigravity Awesome Skills | AI coding skills and plugins';
+    ? `AgentForge Skills | ${visibleCountLabel} AI coding skills and plugins`
+    : 'AgentForge Skills | AI coding skills and plugins';
   const description = visibleCount > 0
     ? `Explore ${visibleCount.toLocaleString('en-US')} installable agentic skills, specialized plugins, bundles, and workflows for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and other AI coding assistants.`
     : 'Explore installable agentic skills, specialized plugins, bundles, and workflows for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and other AI coding assistants.';
@@ -337,7 +337,7 @@ export function buildHomeMeta(skillCount: number): SeoMeta {
       {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Antigravity Awesome Skills',
+        name: 'AgentForge Skills',
         description,
         url: canonicalUrl,
         isPartOf: buildWebSiteSchema(canonicalUrl),
@@ -345,7 +345,7 @@ export function buildHomeMeta(skillCount: number): SeoMeta {
         about: buildSoftwareSourceCodeSchema(canonicalUrl, visibleCount),
         mainEntity: {
           '@type': 'ItemList',
-          name: 'Antigravity Awesome Skills catalog',
+          name: 'AgentForge Skills catalog',
         },
       },
       buildOrganizationSchema(),
@@ -358,14 +358,14 @@ export function buildHomeMeta(skillCount: number): SeoMeta {
 
 export function buildPluginsMeta(pluginCount: number): SeoMeta {
   const countLabel = pluginCount > 0 ? `${pluginCount.toLocaleString('en-US')} ` : '';
-  const title = `AAS Specialized Plugins | ${countLabel}AI coding workflow packs`;
+  const title = `AF Specialized Plugins | ${countLabel}AI coding workflow packs`;
   const description = `Compare ${countLabel}specialized plugin packs for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, mobile apps, automation, and agent or MCP systems.`;
 
   return {
     title,
     description,
     canonicalPath: '/plugins',
-    ogTitle: 'AAS Specialized Plugins | AI coding workflow packs',
+    ogTitle: 'AF Specialized Plugins | AI coding workflow packs',
     ogDescription: description,
     ogImage: DEFAULT_SOCIAL_IMAGE,
     twitterCard: 'summary_large_image',
@@ -373,13 +373,13 @@ export function buildPluginsMeta(pluginCount: number): SeoMeta {
       {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'AAS Specialized Plugins',
+        name: 'AF Specialized Plugins',
         description,
         url: canonicalUrl,
         isPartOf: buildWebSiteSchema(canonicalUrl),
         mainEntity: {
           '@type': 'ItemList',
-          name: 'AAS specialized plugin packs',
+          name: 'AF specialized plugin packs',
           numberOfItems: pluginCount,
         },
       },
@@ -396,13 +396,13 @@ export function buildSkillMeta(skill: Skill, isPriority = false, canonicalPath =
   const safeSource = skill.source || 'community contributors';
   const added = skill.date_added ? `Added ${skill.date_added}. ` : '';
   const trust = isPriority ? ` Prioritized in our catalog for quality and reuse. ` : ' ';
-  const title = `${safeName} | Antigravity Awesome Skills`;
+  const title = `${safeName} | AgentForge Skills`;
   const description = `${added}Use the @${safeName} skill for ${safeDescription} (${safeCategory}, ${safeSource}).${trust}Install and run quickly with your CLI workflow.`;
   return {
     title,
     description: description.trim(),
     canonicalPath,
-    ogTitle: `@${safeName} | Antigravity Awesome Skills`,
+    ogTitle: `@${safeName} | AgentForge Skills`,
     ogDescription: description,
     ogImage: DEFAULT_SOCIAL_IMAGE,
     twitterCard: 'summary',
@@ -423,14 +423,14 @@ export function buildSkillMeta(skill: Skill, isPriority = false, canonicalPath =
         },
         provider: {
           '@type': 'Organization',
-          name: 'Antigravity Awesome Skills',
+          name: 'AgentForge Skills',
         },
         keywords: [safeCategory, safeSource],
         inLanguage: 'en',
         operatingSystem: 'Cross-platform',
         isPartOf: {
           '@type': 'CollectionPage',
-          name: 'Antigravity Awesome Skills',
+          name: 'AgentForge Skills',
           url: getCatalogBaseUrl(canonicalUrl),
         },
       },
@@ -454,10 +454,10 @@ export function buildSkillMeta(skill: Skill, isPriority = false, canonicalPath =
 export function buildSkillFallbackMeta(skillId: string): SeoMeta {
   const safeId = skillId || 'skill';
   return {
-    title: `${safeId} | Antigravity Awesome Skills`,
-    description: 'Installable AI skill details are loading. Browse the catalog and launch the right skill with the antigravity-awesome-skills CLI.',
+    title: `${safeId} | AgentForge Skills`,
+    description: 'Installable AI skill details are loading. Browse the catalog and launch the right skill with the agentforge-skills CLI.',
     canonicalPath: `/skill/${encodeURIComponent(safeId)}`,
-    ogTitle: `@${safeId} | Antigravity Awesome Skills`,
+    ogTitle: `@${safeId} | AgentForge Skills`,
     ogDescription: 'Installable AI skill details are loading. Browse the catalog and launch the right skill quickly.',
     ogImage: DEFAULT_SOCIAL_IMAGE,
     twitterCard: 'summary',
@@ -471,7 +471,7 @@ export function buildSkillFallbackMeta(skillId: string): SeoMeta {
         url: canonicalUrl,
         provider: {
           '@type': 'Organization',
-          name: 'Antigravity Awesome Skills',
+          name: 'AgentForge Skills',
         },
         inLanguage: 'en',
       },

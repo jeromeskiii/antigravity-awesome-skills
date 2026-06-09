@@ -1,30 +1,30 @@
 <!-- registry-sync: version=11.11.0; skills=1494; stars=39451; updated_at=2026-06-02T11:24:09+00:00 -->
-# 🌌 Antigravity Awesome Skills: 1,494+ 代理技能，适用于 Claude Code、Gemini CLI、Cursor、Copilot 及更多工具
+# 🌌 AgentForge Skills: 1,494+ 代理技能，适用于 Claude Code、Gemini CLI、Cursor、Copilot 及更多工具
 
 > **可安装的 GitHub 技能库，包含 1,494+ 个代理技能，适用于 Claude Code、Cursor、Codex CLI、Gemini CLI、Antigravity 和其他 AI 编码助手。**
 
-Antigravity Awesome Skills 是一个 GitHub 仓库和安装器 CLI，提供可复用的 `SKILL.md` 剧本。与其收集随机提示词，你可以获得一个可搜索、可安装的技能库，涵盖规划、编码、调试、测试、安全审查、基础设施工作、产品工作流和成长任务，支持主流 AI 编码助手。
+AgentForge Skills 是一个 GitHub 仓库和安装器 CLI，提供可复用的 `SKILL.md` 剧本。与其收集随机提示词，你可以获得一个可搜索、可安装的技能库，涵盖规划、编码、调试、测试、安全审查、基础设施工作、产品工作流和成长任务，支持主流 AI 编码助手。
 
-**从这里开始：** [为仓库加星](https://github.com/sickn33/antigravity-awesome-skills/stargazers) · [1 分钟安装](#installation) · [选择你的工具](#choose-your-tool) · [按工具查看最佳技能](#best-skills-by-tool) · [捆绑包](users/bundles.md) · [工作流](users/workflows.md)
+**从这里开始：** [为仓库加星](https://github.com/sickn33/agentforge-skills/stargazers) · [1 分钟安装](#installation) · [选择你的工具](#choose-your-tool) · [按工具查看最佳技能](#best-skills-by-tool) · [捆绑包](users/bundles.md) · [工作流](users/workflows.md)
 
-[![GitHub stars](https://img.shields.io/badge/⭐%2035%2C000%2B%20Stars-gold?style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills/stargazers)
+[![GitHub stars](https://img.shields.io/badge/⭐%2035%2C000%2B%20Stars-gold?style=for-the-badge)](https://github.com/sickn33/agentforge-skills/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Anthropic-purple)](https://claude.ai)
 [![Cursor](https://img.shields.io/badge/Cursor-AI%20IDE-orange)](https://cursor.sh)
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-OpenAI-green)](https://github.com/openai/codex)
 [![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Google-blue)](https://github.com/google-gemini/gemini-cli)
-[![Latest Release](https://img.shields.io/github/v/release/sickn33/antigravity-awesome-skills?display_name=tag&style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills/releases/latest)
-[![Install with NPX](https://img.shields.io/badge/Install-npx%20antigravity--awesome--skills-black?style=for-the-badge&logo=npm)](#installation)
+[![Latest Release](https://img.shields.io/github/v/release/sickn33/agentforge-skills?display_name=tag&style=for-the-badge)](https://github.com/sickn33/agentforge-skills/releases/latest)
+[![Install with NPX](https://img.shields.io/badge/Install-npx%20agentforge--skills-black?style=for-the-badge&logo=npm)](#installation)
 [![Kiro](https://img.shields.io/badge/Kiro-AWS-orange?style=for-the-badge)](https://kiro.dev)
 [![Copilot](https://img.shields.io/badge/Copilot-GitHub-lightblue?style=for-the-badge)](https://github.com/features/copilot)
 [![OpenCode](https://img.shields.io/badge/OpenCode-CLI-gray?style=for-the-badge)](https://github.com/opencode-ai/opencode)
-[![Antigravity](https://img.shields.io/badge/Antigravity-AI%20IDE-red?style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills)
+[![Antigravity](https://img.shields.io/badge/Antigravity-AI%20IDE-red?style=for-the-badge)](https://github.com/sickn33/agentforge-skills)
 
 **当前版本：V11.5.0。** 值得 35k+ GitHub 星标信赖，该仓库结合了官方和社区的技能集合，提供捆绑包、工作流、安装路径和文档，帮助你从首次安装快速过渡到日常使用。
 
 ## 为什么开发者为这个仓库加星
 
-- **可安装，而不仅是启发式**：使用 `npx antigravity-awesome-skills` 将技能放置在你的工具期望的位置。
+- **可安装，而不仅是启发式**：使用 `npx agentforge-skills` 将技能放置在你的工具期望的位置。
 - **为主要代理工作流构建**：Claude Code、Cursor、Codex CLI、Gemini CLI、Antigravity、Kiro、OpenCode、Copilot 等。
 - **广泛的覆盖范围和实用价值**：1,494+ 个技能，涵盖开发、测试、安全、基础设施、产品和营销。
 - **更快的入门**：捆绑包和工作流减少了从"发现这个仓库"到"使用第一个技能"的时间。
@@ -63,7 +63,7 @@ Antigravity Awesome Skills 是一个 GitHub 仓库和安装器 CLI，提供可�
 
 ### 1. 🐣 背景：这是什么？
 
-**Antigravity Awesome Skills**（版本 11.5.0）是一个大型可安装技能库，适用于 AI 编码助手。它包括入门文档、捆绑包、工作流、生成的目录和 CLI 安装器，让你无需手动拼接数十个仓库就能从发现过渡到实际使用。
+**AgentForge Skills**（版本 11.5.0）是一个大型可安装技能库，适用于 AI 编码助手。它包括入门文档、捆绑包、工作流、生成的目录和 CLI 安装器，让你无需手动拼接数十个仓库就能从发现过渡到实际使用。
 
 AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是专注的 markdown 剧本，教代理如何重复执行工作流并提供更好的上下文，无论是部署、API 设计、测试、产品策略、SEO 还是文档。
 
@@ -75,7 +75,7 @@ AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是�
 
    ```bash
    # 默认：~/.agents/skills（Antigravity 2.0 全局）。使用 --path 指定其他位置。
-   npx antigravity-awesome-skills
+   npx agentforge-skills
    ```
 2. **验证**：
 
@@ -122,7 +122,7 @@ AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是�
 
 ## 集成指南
 
-如果你的真实问题是"如何在我的工具中使用 Antigravity Awesome Skills？"，请使用相应的指南：
+如果你的真实问题是"如何在我的工具中使用 AgentForge Skills？"，请使用相应的指南：
 
 - **[Claude Code](users/claude-code-skills.md)**：安装路径、入门提示词、插件市场流程和首次使用指南。
 - **[Cursor](users/cursor-skills.md)**：聊天优先使用、前端/全栈入门技能和实用提示词。
@@ -132,13 +132,13 @@ AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是�
 
 ## 快速常见问题
 
-### 什么是 Antigravity Awesome Skills？
+### 什么是 AgentForge Skills？
 
 它是一个可安装的 GitHub 库，包含适用于 Claude Code、Cursor、Codex CLI、Gemini CLI、Antigravity 和相关 AI 编码助手的可复用 `SKILL.md` 剧本。
 
 ### 如何安装它？
 
-使用 `npx antigravity-awesome-skills`，或工具特定标志，如 `--codex`、`--cursor`、`--gemini` 或 `--claude`，当你希望安装器定位到特定技能目录时。
+使用 `npx agentforge-skills`，或工具特定标志，如 `--codex`、`--cursor`、`--gemini` 或 `--claude`，当你希望安装器定位到特定技能目录时。
 
 ### 技能和 MCP 工具有什么区别？
 
@@ -163,7 +163,7 @@ AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是�
 | **Codex CLI**   | CLI  | `(User Prompt) Use skill-name...` | `.codex/skills/`                                                        |
 | **Kiro CLI**    | CLI  | `(Auto) Skills load on-demand`    | 全局:`~/.kiro/skills/` · 工作区：`.kiro/skills/`                |
 | **Kiro IDE**    | IDE  | `/skill-name or (Auto)`           | 全局:`~/.kiro/skills/` · 工作区：`.kiro/skills/`                |
-| **Antigravity** | IDE  | `(Agent Mode) Use skill...`       | 全局:`~/.agents/skills/` · 工作区：`.agent/skills/` |
+| **AgentForge** | IDE  | `(Agent Mode) Use skill...`       | 全局:`~/.agents/skills/` · 工作区：`.agent/skills/` |
 | **Cursor**      | IDE  | `@skill-name (in Chat)`           | `.cursor/skills/`                                                       |
 | **Copilot**     | Ext  | `(Paste content manually)`        | N/A                                                                       |
 | **OpenCode**    | CLI  | `opencode run @skill-name`        | `.agents/skills/`                                                       |
@@ -183,7 +183,7 @@ AI 代理很聪明，但仍需要**特定于任务的操作指令**。技能是�
 ### 选项 A：npx（推荐）
 
 ```bash
-npx antigravity-awesome-skills
+npx agentforge-skills
 ```
 
 2. 验证默认安装：
@@ -205,8 +205,8 @@ Use @brainstorming to plan a SaaS MVP.
 如果你使用 Claude Code 并更喜欢插件市场流程，此仓库现在提供了根 `.claude-plugin/marketplace.json`：
 
 ```text
-/plugin marketplace add sickn33/antigravity-awesome-skills
-/plugin install antigravity-awesome-skills
+/plugin marketplace add sickn33/agentforge-skills
+/plugin install agentforge-skills
 ```
 
 这通过 Claude Code 的插件市场入口点安装了相同的支持仓库的技能库。
@@ -216,7 +216,7 @@ Use @brainstorming to plan a SaaS MVP.
 如果你使用 Codex 并更喜欢市场风格的插件源，而不是将技能复制到 `.codex/skills/`，此仓库现在提供：
 
 - `.agents/plugins/marketplace.json`
-- `plugins/antigravity-awesome-skills/.codex-plugin/plugin.json`
+- `plugins/agentforge-skills/.codex-plugin/plugin.json`
 
 Codex 插件通过仓库本地插件入口指向相同的精选 `skills/` 树，因此库可以作为可安装的 Codex 插件源公开，而无需重复目录。
 
@@ -224,17 +224,17 @@ Codex 插件通过仓库本地插件入口指向相同的精选 `skills/` 树，
 
 | 工具           | 安装                                                                  | 首次使用                                              |
 | -------------- | ------------------------------------------------------------------------ | ------------------------------------------------------ |
-| Claude Code    | `npx antigravity-awesome-skills --claude` 或 Claude 插件市场 | `>> /brainstorming help me plan a feature`           |
-| Cursor         | `npx antigravity-awesome-skills --cursor`                              | `@brainstorming help me plan a feature`              |
-| Gemini CLI     | `npx antigravity-awesome-skills --gemini`                              | `Use brainstorming to plan a feature`                |
-| Codex CLI      | `npx antigravity-awesome-skills --codex`                               | `Use brainstorming to plan a feature`                |
-| Antigravity    | `npx antigravity-awesome-skills --antigravity`                         | `Use @brainstorming to plan a feature`               |
-| Kiro CLI       | `npx antigravity-awesome-skills --kiro`                                | `Use brainstorming to plan a feature`                |
-| Kiro IDE       | `npx antigravity-awesome-skills --path ~/.kiro/skills`                 | `Use @brainstorming to plan a feature`               |
+| Claude Code    | `npx agentforge-skills --claude` 或 Claude 插件市场 | `>> /brainstorming help me plan a feature`           |
+| Cursor         | `npx agentforge-skills --cursor`                              | `@brainstorming help me plan a feature`              |
+| Gemini CLI     | `npx agentforge-skills --gemini`                              | `Use brainstorming to plan a feature`                |
+| Codex CLI      | `npx agentforge-skills --codex`                               | `Use brainstorming to plan a feature`                |
+| AgentForge    | `npx agentforge-skills --antigravity`                         | `Use @brainstorming to plan a feature`               |
+| Kiro CLI       | `npx agentforge-skills --kiro`                                | `Use brainstorming to plan a feature`                |
+| Kiro IDE       | `npx agentforge-skills --path ~/.kiro/skills`                 | `Use @brainstorming to plan a feature`               |
 | GitHub Copilot | _无安装器 — 手动粘贴技能或规则_                       | `Ask Copilot to use brainstorming to plan a feature` |
-| OpenCode       | `npx antigravity-awesome-skills --path .agents/skills`                 | `opencode run @brainstorming help me plan a feature` |
-| AdaL CLI       | `npx antigravity-awesome-skills --path .adal/skills`                   | `Use brainstorming to plan a feature`                |
-| 自定义路径    | `npx antigravity-awesome-skills --path ./my-skills`                    | 取决于你的工具                                   |
+| OpenCode       | `npx agentforge-skills --path .agents/skills`                 | `opencode run @brainstorming help me plan a feature` |
+| AdaL CLI       | `npx agentforge-skills --path .adal/skills`                   | `Use brainstorming to plan a feature`                |
+| 自定义路径    | `npx agentforge-skills --path ./my-skills`                    | 取决于你的工具                                   |
 
 ## 按工具查看最佳技能
 
@@ -356,7 +356,7 @@ Use @security-auditor to review this API endpoint for auth and validation risks.
 - 加固生产：`Security Developer` + `DevOps & Cloud` + `Observability & Monitoring`。
 - 发布 OSS 变更：`Essentials` + `OSS Maintainer`。
 
-## Antigravity 工作流
+## AgentForge 工作流
 
 捆绑包帮助你选择技能。工作流帮助你按顺序执行它们。
 
@@ -380,7 +380,7 @@ Use @security-auditor to review this API endpoint for auth and validation risks.
 
 在安装之前需要将此仓库与其他技能库进行比较？从这里开始：
 
-- **[Antigravity Awesome Skills vs Awesome Claude Skills](users/antigravity-awesome-skills-vs-awesome-claude-skills.md)** 了解广度 vs 精选列表的权衡。
+- **[AgentForge Skills vs Awesome Claude Skills](users/agentforge-skills-vs-awesome-claude-skills.md)** 了解广度 vs 精选列表的权衡。
 - **[GitHub 上最佳 Claude Code 技能](users/best-claude-code-skills-github.md)** 了解高意图短名单。
 - **[GitHub 上最佳 Cursor 技能](users/best-cursor-skills-github.md)** 了解兼容 Cursor 的选项和选择标准。
 
@@ -428,10 +428,10 @@ Use @security-auditor to review this API endpoint for auth and validation risks.
 在 Windows 上使用正常安装流程：
 
 ```bash
-git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skills
+git clone https://github.com/sickn33/agentforge-skills.git .agent/skills
 ```
 
-如果你有在移除的符号链接变通方法附近创建的旧克隆，请重新安装到新目录或重新运行 `npx antigravity-awesome-skills` 安装器。
+如果你有在移除的符号链接变通方法附近创建的旧克隆，请重新安装到新目录或重新运行 `npx agentforge-skills` 安装器。
 
 ### Windows 截断或上下文崩溃循环
 
@@ -443,7 +443,7 @@ git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skill
 
 - 清理前的备份路径
 - 通常需要清除的存储文件夹
-- 根据 [issue #274](https://github.com/sickn33/antigravity-awesome-skills/issues/274) 改编的可选批处理助手
+- 根据 [issue #274](https://github.com/sickn33/agentforge-skills/issues/274) 改编的可选批处理助手
 
 ### Linux 和 macOS 代理过载
 
@@ -497,7 +497,7 @@ npm run app:dev
 
 这将将生成的技能索引复制到 `apps/web-app/public/skills.json`，将当前的 `skills/` 树镜像到 `apps/web-app/public/skills/`，并启动 Vite 开发服务器。
 
-**在线托管：**相同的应用可在 [https://sickn33.github.io/antigravity-awesome-skills/](https://sickn33.github.io/antigravity-awesome-skills/) 获得，并在每次推送到 `main` 时自动部署。要启用一次：**设置 → 页面 → 构建和部署 → 源：GitHub Actions**。
+**在线托管：**相同的应用可在 [https://sickn33.github.io/agentforge-skills/](https://sickn33.github.io/agentforge-skills/) 获得，并在每次推送到 `main` 时自动部署。要启用一次：**设置 → 页面 → 构建和部署 → 源：GitHub Actions**。
 
 ## 贡献
 
@@ -510,8 +510,8 @@ npm run app:dev
 
 ## 社区
 
-- [Discussions](https://github.com/sickn33/antigravity-awesome-skills/discussions) 用于提问、想法、展示帖子和社区反馈。
-- [Issues](https://github.com/sickn33/antigravity-awesome-skills/issues) 用于可重现的错误和具体的、可操作的改进请求。
+- [Discussions](https://github.com/sickn33/agentforge-skills/discussions) 用于提问、想法、展示帖子和社区反馈。
+- [Issues](https://github.com/sickn33/agentforge-skills/issues) 用于可重现的错误和具体的、可操作的改进请求。
 - [在 X 上关注 @sickn33](https://x.com/sickn33) 获取项目更新和发布。
 - [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md) 用于社区期望和审核标准。
 - [`SECURITY.md`](../SECURITY.md) 用于安全报告。
@@ -606,11 +606,11 @@ npm run app:dev
 
 ## 仓库贡献者
 
-<a href="https://github.com/sickn33/antigravity-awesome-skills/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=sickn33/antigravity-awesome-skills" alt="Repository contributors" />
+<a href="https://github.com/sickn33/agentforge-skills/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=sickn33/agentforge-skills" alt="Repository contributors" />
 </a>
 
-Made with [contrib.rocks](https://contrib.rocks)。*（图像可能已缓存；[在 GitHub 上查看实时贡献者](https://github.com/sickn33/antigravity-awesome-skills/graphs/contributors)。)*
+Made with [contrib.rocks](https://contrib.rocks)。*（图像可能已缓存；[在 GitHub 上查看实时贡献者](https://github.com/sickn33/agentforge-skills/graphs/contributors)。)*
 
 我们正式感谢以下贡献者帮助使这个仓库变得出色！
 
@@ -768,10 +768,10 @@ Made with [contrib.rocks](https://contrib.rocks)。*（图像可能已缓存；[
 
 ## 星标历史
 
-[![sickn33/antigravity-awesome-skills - Star History Chart](https://api.star-history.com/image?repos=sickn33/antigravity-awesome-skills&style=landscape1)](https://star-history.com/sickn33/antigravity-awesome-skills)
+[![sickn33/agentforge-skills - Star History Chart](https://api.star-history.com/image?repos=sickn33/agentforge-skills&style=landscape1)](https://star-history.com/sickn33/agentforge-skills)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sickn33/antigravity-awesome-skills&type=date&legend=top-left)](https://www.star-history.com/#sickn33/antigravity-awesome-skills&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=sickn33/agentforge-skills&type=date&legend=top-left)](https://www.star-history.com/#sickn33/agentforge-skills&type=date&legend=top-left)
 
-如果 Antigravity Awesome Skills 对你有帮助，请考虑 ⭐ 为仓库加星！
+如果 AgentForge Skills 对你有帮助，请考虑 ⭐ 为仓库加星！
 
 <!-- GitHub Topics (for maintainers): claude-code, gemini-cli, codex-cli, antigravity, cursor, github-copilot, opencode, agentic-skills, ai-coding, llm-tools, ai-agents, autonomous-coding, mcp, ai-developer-tools, ai-pair-programming, vibe-coding, skill, skills, SKILL.md, rules.md, CLAUDE.md, GEMINI.md, CURSOR.md -->

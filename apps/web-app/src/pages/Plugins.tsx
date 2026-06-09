@@ -3,10 +3,10 @@ import { specializedPlugins } from '../data/specializedPlugins';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { buildPluginsMeta } from '../utils/seo';
 
-const repoBaseUrl = 'https://github.com/sickn33/antigravity-awesome-skills';
+const repoBaseUrl = 'https://github.com/sickn33/agentforge-skills';
 
 function pluginFolderUrl(pluginId: string): string {
-  return `${repoBaseUrl}/tree/main/plugins/antigravity-bundle-${pluginId}`;
+  return `${repoBaseUrl}/tree/main/plugins/agentforge-bundle-${pluginId}`;
 }
 
 function pluginDocUrl(): string {
@@ -33,10 +33,10 @@ export function Plugins(): React.ReactElement {
             Specialized Plugins
           </p>
           <h1 className="max-w-[24ch] text-3xl font-bold tracking-tight text-slate-900 [text-wrap:balance] sm:text-[3.25rem] sm:leading-[0.97] dark:text-slate-100">
-            Choose the focused AAS plugin for your AI coding workflow
+            Choose the focused AF plugin for your AI coding workflow
           </h1>
           <p className="mt-4 max-w-4xl text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-300">
-            AAS specialized plugins are focused, domain-specific distributions of the 1,525+ skill library.
+            AF specialized plugins are focused, domain-specific distributions of the 1,525+ skill library.
             Start here when you know the job: web apps, security, data analytics, documents, DevOps, QA,
             OSS maintenance, mobile apps, automation, or agent and MCP systems.
           </p>
@@ -105,7 +105,7 @@ function PluginSection({
     <section className="space-y-4">
       <div>
         <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">
-          AAS plugin catalog
+          AF plugin catalog
         </p>
         <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{title}</h2>
       </div>

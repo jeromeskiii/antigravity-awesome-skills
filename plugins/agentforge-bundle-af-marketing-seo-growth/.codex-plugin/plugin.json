@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-marketing-seo-growth",
+  "version": "13.0.0",
+  "description": "Install the \"AF Marketing, SEO & Growth\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-marketing-seo-growth",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF Marketing, SEO & Growth",
+    "shortDescription": "Specialized Product Plugins - Next Wave · 9 curated skills",
+    "longDescription": "Founders and growth teams creating content, SEO systems, experiments, and email campaigns. Covers Content Creator, SEO Audit, and 7 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins - Next Wave",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}

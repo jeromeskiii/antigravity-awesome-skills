@@ -239,7 +239,7 @@ function assertJsonLdTypes(htmlText, requiredTypes) {
 
 function assertRepositoryJsonLdSignals(htmlText) {
   const entries = extractJsonLdEntries(htmlText);
-  const repoUrl = 'https://github.com/sickn33/antigravity-awesome-skills';
+  const repoUrl = 'https://github.com/sickn33/agentforge-skills';
   const sourceCode = entries.find((entry) => entry?.['@type'] === 'SoftwareSourceCode');
   const organization = entries.find((entry) => entry?.['@type'] === 'Organization');
   const collectionPage = entries.find((entry) => entry?.['@type'] === 'CollectionPage');
@@ -289,7 +289,7 @@ export function assertPluginsDiscoveryMeta(htmlText) {
   const ogTitle = extractMetaContent(htmlText, 'property', 'og:title') || '';
   const combined = [title, description, ogTitle].join(' ');
 
-  assert(combined.includes('AAS Specialized Plugins'), 'Plugins page SEO metadata must expose the plugin landing title.');
+  assert(combined.includes('AF Specialized Plugins'), 'Plugins page SEO metadata must expose the plugin landing title.');
   assert(combined.includes('specialized plugin packs'), 'Plugins page SEO metadata must mention specialized plugin packs.');
   assertJsonLdTypes(htmlText, ['CollectionPage', 'Organization']);
 }
@@ -343,12 +343,12 @@ export function assertRobots(robotsText) {
 export function assertLlms(llmsText) {
   const text = String(llmsText ?? '');
   const requiredSnippets = [
-    '# Antigravity Awesome Skills',
+    '# AgentForge Skills',
     '1,525+',
     'specialized plugins',
     'Claude Code',
     'Codex CLI',
-    'https://github.com/sickn33/antigravity-awesome-skills',
+    'https://github.com/sickn33/agentforge-skills',
     'Canonical source of truth',
   ];
 

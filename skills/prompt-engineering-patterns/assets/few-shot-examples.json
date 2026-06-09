@@ -17,22 +17,39 @@
     {
       "input": "Apple CEO Tim Cook announced the new iPhone at an event in Cupertino on September 12th.",
       "output": {
-        "persons": ["Tim Cook"],
-        "organizations": ["Apple"],
-        "products": ["iPhone"],
-        "locations": ["Cupertino"],
-        "dates": ["September 12th"]
+        "persons": [
+          "Tim Cook"
+        ],
+        "organizations": [
+          "Apple"
+        ],
+        "products": [
+          "iPhone"
+        ],
+        "locations": [
+          "Cupertino"
+        ],
+        "dates": [
+          "September 12th"
+        ]
       }
     },
     {
       "input": "Microsoft acquired GitHub for $7.5 billion in 2018.",
       "output": {
         "persons": [],
-        "organizations": ["Microsoft", "GitHub"],
+        "organizations": [
+          "Microsoft",
+          "GitHub"
+        ],
         "products": [],
         "locations": [],
-        "dates": ["2018"],
-        "monetary_values": ["$7.5 billion"]
+        "dates": [
+          "2018"
+        ],
+        "monetary_values": [
+          "$7.5 billion"
+        ]
       }
     }
   ],

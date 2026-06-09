@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-data-analytics",
+  "version": "13.0.0",
+  "description": "Install the \"AF Data Analytics\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-data-analytics",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF Data Analytics",
+    "shortDescription": "Specialized Product Plugins · 8 curated skills",
+    "longDescription": "Operators, analysts, and builders working with product analytics, SQL, dashboards, and experiments. Covers Analytics Tracking, SQL Pro, and 6 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}

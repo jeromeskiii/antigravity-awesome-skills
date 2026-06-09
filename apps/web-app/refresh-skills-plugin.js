@@ -13,13 +13,13 @@ const require = createRequire(import.meta.url);
 const { resolveSafeRealPath } = require('../../tools/lib/symlink-safety');
 const ROOT_DIR = path.resolve(__dirname, '..', '..');
 
-const UPSTREAM_REPO = 'https://github.com/sickn33/antigravity-awesome-skills.git';
+const UPSTREAM_REPO = 'https://github.com/sickn33/agentforge-skills.git';
 const UPSTREAM_NAME = 'upstream';
-const REPO_TAR_URL = 'https://github.com/sickn33/antigravity-awesome-skills/archive/refs/heads/main.tar.gz';
-const REPO_ZIP_URL = 'https://github.com/sickn33/antigravity-awesome-skills/archive/refs/heads/main.zip';
-const COMMITS_API_URL = 'https://api.github.com/repos/sickn33/antigravity-awesome-skills/commits/main';
+const REPO_TAR_URL = 'https://github.com/sickn33/agentforge-skills/archive/refs/heads/main.tar.gz';
+const REPO_ZIP_URL = 'https://github.com/sickn33/agentforge-skills/archive/refs/heads/main.zip';
+const COMMITS_API_URL = 'https://api.github.com/repos/sickn33/agentforge-skills/commits/main';
 const SHA_FILE = path.join(__dirname, '.last-sync-sha');
-const ARCHIVE_ROOT = 'antigravity-awesome-skills-main/';
+const ARCHIVE_ROOT = 'agentforge-skills-main/';
 
 // ─── Utility helpers ───
 
@@ -475,7 +475,7 @@ async function syncWithArchive() {
         }
 
         // 3. Move skills to root
-        const extractedRoot = path.join(tempDir, 'antigravity-awesome-skills-main');
+        const extractedRoot = path.join(tempDir, 'agentforge-skills-main');
         const srcSkills = path.join(extractedRoot, 'skills');
         const srcIndex = path.join(extractedRoot, 'skills_index.json');
         const destSkills = path.join(ROOT_DIR, 'skills');

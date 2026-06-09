@@ -17,7 +17,7 @@
         "keyword": "productivity app",
         "search_volume": 38000,
         "competition_level": "high",
-        "relevance_score": 0.90,
+        "relevance_score": 0.9,
         "difficulty_score": 68.2,
         "potential_score": 75.1,
         "recommendation": "High priority - target immediately"
@@ -86,12 +86,16 @@
     "keyword_gaps": [
       {
         "keyword": "ai prioritization",
-        "used_by": ["None of the major competitors"],
+        "used_by": [
+          "None of the major competitors"
+        ],
         "opportunity": "Unique positioning opportunity"
       },
       {
         "keyword": "smart task manager",
-        "used_by": ["Things 3"],
+        "used_by": [
+          "Things 3"
+        ],
         "opportunity": "Underutilized by most competitors"
       }
     ]
@@ -102,13 +106,19 @@
         {
           "title": "TaskFlow - AI Task Manager",
           "length": 26,
-          "keywords_included": ["task manager", "ai"],
+          "keywords_included": [
+            "task manager",
+            "ai"
+          ],
           "strategy": "brand_plus_primary"
         },
         {
           "title": "TaskFlow: Smart Todo & Tasks",
           "length": 29,
-          "keywords_included": ["todo", "tasks"],
+          "keywords_included": [
+            "todo",
+            "tasks"
+          ],
           "strategy": "brand_plus_multiple"
         }
       ],
@@ -121,7 +131,12 @@
         {
           "title": "TaskFlow - AI Task Manager & Team Productivity",
           "length": 48,
-          "keywords_included": ["task manager", "ai", "team", "productivity"],
+          "keywords_included": [
+            "task manager",
+            "ai",
+            "team",
+            "productivity"
+          ],
           "strategy": "keyword_rich"
         }
       ],

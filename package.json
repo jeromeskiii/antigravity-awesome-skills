@@ -1,6 +1,6 @@
 {
-  "name": "antigravity-awesome-skills",
-  "version": "12.2.1",
+  "name": "agentforge-skills",
+  "version": "13.0.0",
   "description": "1,525+ agentic skills for Claude Code, Gemini CLI, Cursor, Antigravity & more. Installer CLI.",
   "license": "MIT",
   "scripts": {
@@ -64,10 +64,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sickn33/antigravity-awesome-skills.git"
+    "url": "git+https://github.com/sickn33/agentforge-skills.git"
   },
   "bin": {
-    "antigravity-awesome-skills": "tools/bin/install.js"
+    "agentforge-skills": "tools/bin/install.js"
   },
   "files": [
     "tools/bin",

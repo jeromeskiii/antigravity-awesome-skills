@@ -11,7 +11,7 @@ tags: [agent-manager, orchestration, multi-agent, setup]
 tools: [antigravity, gemini]
 ---
 
-# Antigravity Agent Manager
+# AgentForge Agent Manager
 
 ## Overview
 

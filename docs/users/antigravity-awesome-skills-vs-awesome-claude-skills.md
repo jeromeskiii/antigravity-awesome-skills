@@ -1,25 +1,25 @@
-# Antigravity Awesome Skills vs Awesome Claude Skills
+# AgentForge Skills vs Awesome Claude Skills
 
-If you are comparing **Antigravity Awesome Skills** with **Awesome Claude Skills**, the decision usually comes down to breadth vs curation.
+If you are comparing **AgentForge Skills** with **Awesome Claude Skills**, the decision usually comes down to breadth vs curation.
 
 For clarity: the repository many people still refer to as `awesome-claude-skills` now lives at [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills).
 
 ## TL;DR
 
-- Choose **Antigravity Awesome Skills** if you want a large installable library, broad tool coverage, and strong onboarding.
+- Choose **AgentForge Skills** if you want a large installable library, broad tool coverage, and strong onboarding.
 - Choose **VoltAgent Awesome Agent Skills** if you want a curated list with a strong official-team angle and a tighter scope.
 
 ## At-a-glance comparison
 
-| Criteria | Antigravity Awesome Skills | VoltAgent Awesome Agent Skills |
+| Criteria | AgentForge Skills | VoltAgent Awesome Agent Skills |
 | --- | --- | --- |
 | Best for | Breadth, installation, multi-tool daily use | Curated discovery and official/community highlights |
 | Catalog shape | Large installable library with bundles, workflows, docs, and generated catalog | Curated awesome-list style collection |
-| Supported tools | Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, Kiro, OpenCode, Copilot, more | Claude Code, Codex, Antigravity, Gemini CLI, Cursor, Copilot, OpenCode, Windsurf, more |
+| Supported tools | Claude Code, Cursor, Codex CLI, Gemini CLI, AgentForge, Kiro, OpenCode, Copilot, more | Claude Code, Codex, AgentForge, Gemini CLI, Cursor, Copilot, OpenCode, Windsurf, more |
 | Onboarding | Installation docs, bundles, workflows, getting-started guides | Curated README and categorized references |
 | Good fit when | You want one repo to install and work from | You want a smaller list to browse and evaluate |
 
-## Why choose Antigravity Awesome Skills
+## Why choose AgentForge Skills
 
 - You want a single GitHub repository that acts as both a skill source and an installable working library.
 - You care about onboarding assets like [`bundles.md`](bundles.md), [`workflows.md`](workflows.md), and tool-specific guides.

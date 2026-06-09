@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-devops-cloud",
+  "version": "13.0.0",
+  "description": "Install the \"AF DevOps & Cloud\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-devops-cloud",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF DevOps & Cloud",
+    "shortDescription": "Specialized Product Plugins · 9 curated skills",
+    "longDescription": "Teams shipping infrastructure, deployments, and operational workflows. Covers Docker Expert, AWS Serverless, and 7 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}

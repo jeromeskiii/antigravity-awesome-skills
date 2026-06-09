@@ -1,7 +1,6 @@
 {
   "version": "2.1",
   "last_updated": "2026-01-21",
-
   "sources": {
     "tier1": {
       "description": "高命中率源，优先抓取",
@@ -50,7 +49,6 @@
         }
       ]
     },
-
     "tier2": {
       "description": "中等命中率，按需抓取",
       "batch_a": [
@@ -62,7 +60,7 @@
           "extract": "latest_issue",
           "enabled": true,
           "avg_quality": 4.3,
-          "success_rate": 0.90
+          "success_rate": 0.9
         },
         {
           "id": "fs_blog",
@@ -94,11 +92,10 @@
           "extract": "latest_3",
           "enabled": true,
           "avg_quality": 4.0,
-          "success_rate": 0.90
+          "success_rate": 0.9
         }
       ]
     },
-
     "tier3_browser": {
       "description": "需要浏览器渲染的源",
       "sources": [
@@ -121,12 +118,11 @@
           "extract": "latest_3",
           "enabled": true,
           "avg_quality": 4.6,
-          "success_rate": 0.70,
+          "success_rate": 0.7,
           "note": "Substack 需要 JS 渲染"
         }
       ]
     },
-
     "disabled": {
       "description": "已禁用的源（失效或低质量）",
       "sources": [
@@ -161,7 +157,6 @@
       ]
     }
   },
-
   "fetch_config": {
     "webfetch": {
       "timeout_ms": 30000,
@@ -174,7 +169,6 @@
       "screenshot_on_error": true
     }
   },
-
   "quality_thresholds": {
     "min_score_to_include": 3,
     "target_items": 20,

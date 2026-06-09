@@ -1,14 +1,14 @@
 {
-  "name": "antigravity-awesome-skills",
+  "name": "agentforge-skills",
   "interface": {
-    "displayName": "Antigravity Awesome Skills"
+    "displayName": "AgentForge Skills"
   },
   "plugins": [
     {
-      "name": "antigravity-awesome-skills",
+      "name": "agentforge-skills",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-awesome-skills"
+        "path": "./plugins/agentforge-skills"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -20,7 +20,7 @@
       "name": "agyb-essentials",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-essentials"
+        "path": "./plugins/agentforge-bundle-essentials"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -32,7 +32,7 @@
       "name": "agyb-security-engineer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-security-engineer"
+        "path": "./plugins/agentforge-bundle-security-engineer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -44,7 +44,7 @@
       "name": "agyb-security-developer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-security-developer"
+        "path": "./plugins/agentforge-bundle-security-developer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -56,7 +56,7 @@
       "name": "agyb-web-wizard",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-web-wizard"
+        "path": "./plugins/agentforge-bundle-web-wizard"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -68,7 +68,7 @@
       "name": "agyb-web-designer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-web-designer"
+        "path": "./plugins/agentforge-bundle-web-designer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -80,7 +80,7 @@
       "name": "agyb-full-stack-developer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-full-stack-developer"
+        "path": "./plugins/agentforge-bundle-full-stack-developer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -92,7 +92,7 @@
       "name": "agyb-agent-architect",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-agent-architect"
+        "path": "./plugins/agentforge-bundle-agent-architect"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -104,7 +104,7 @@
       "name": "agyb-llm-application-developer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-llm-application-developer"
+        "path": "./plugins/agentforge-bundle-llm-application-developer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -116,7 +116,7 @@
       "name": "agyb-indie-game-dev",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-indie-game-dev"
+        "path": "./plugins/agentforge-bundle-indie-game-dev"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -128,7 +128,7 @@
       "name": "agyb-python-pro",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-python-pro"
+        "path": "./plugins/agentforge-bundle-python-pro"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -140,7 +140,7 @@
       "name": "agyb-typescript-javascript",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-typescript-javascript"
+        "path": "./plugins/agentforge-bundle-typescript-javascript"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -152,7 +152,7 @@
       "name": "agyb-systems-programming",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-systems-programming"
+        "path": "./plugins/agentforge-bundle-systems-programming"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
       "name": "agyb-startup-founder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-startup-founder"
+        "path": "./plugins/agentforge-bundle-startup-founder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -176,7 +176,7 @@
       "name": "agyb-business-analyst",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-business-analyst"
+        "path": "./plugins/agentforge-bundle-business-analyst"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -188,7 +188,7 @@
       "name": "agyb-marketing-growth",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-marketing-growth"
+        "path": "./plugins/agentforge-bundle-marketing-growth"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -200,7 +200,7 @@
       "name": "agyb-devops-cloud",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-devops-cloud"
+        "path": "./plugins/agentforge-bundle-devops-cloud"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -212,7 +212,7 @@
       "name": "agyb-observability-monitoring",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-observability-monitoring"
+        "path": "./plugins/agentforge-bundle-observability-monitoring"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -224,7 +224,7 @@
       "name": "agyb-data-analytics",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-data-analytics"
+        "path": "./plugins/agentforge-bundle-data-analytics"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -236,7 +236,7 @@
       "name": "agyb-data-engineering",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-data-engineering"
+        "path": "./plugins/agentforge-bundle-data-engineering"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -248,7 +248,7 @@
       "name": "agyb-creative-director",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-creative-director"
+        "path": "./plugins/agentforge-bundle-creative-director"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -260,7 +260,7 @@
       "name": "agyb-qa-testing",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-qa-testing"
+        "path": "./plugins/agentforge-bundle-qa-testing"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -269,10 +269,10 @@
       "category": "Quality Assurance"
     },
     {
-      "name": "agyb-aas-web-app-builder",
+      "name": "agyb-af-web-app-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-web-app-builder"
+        "path": "./plugins/agentforge-bundle-af-web-app-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -281,10 +281,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-product-design-studio",
+      "name": "agyb-af-product-design-studio",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-product-design-studio"
+        "path": "./plugins/agentforge-bundle-af-product-design-studio"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -293,10 +293,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-security-engineer",
+      "name": "agyb-af-security-engineer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-security-engineer"
+        "path": "./plugins/agentforge-bundle-af-security-engineer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -305,10 +305,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-secure-app-builder",
+      "name": "agyb-af-secure-app-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-secure-app-builder"
+        "path": "./plugins/agentforge-bundle-af-secure-app-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -317,10 +317,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-documents-presentations",
+      "name": "agyb-af-documents-presentations",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-documents-presentations"
+        "path": "./plugins/agentforge-bundle-af-documents-presentations"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -329,10 +329,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-data-analytics",
+      "name": "agyb-af-data-analytics",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-data-analytics"
+        "path": "./plugins/agentforge-bundle-af-data-analytics"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -341,10 +341,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-agent-mcp-builder",
+      "name": "agyb-af-agent-mcp-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-agent-mcp-builder"
+        "path": "./plugins/agentforge-bundle-af-agent-mcp-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -353,10 +353,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-oss-maintainer",
+      "name": "agyb-af-oss-maintainer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-oss-maintainer"
+        "path": "./plugins/agentforge-bundle-af-oss-maintainer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -365,10 +365,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-qa-test-automation",
+      "name": "agyb-af-qa-test-automation",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-qa-test-automation"
+        "path": "./plugins/agentforge-bundle-af-qa-test-automation"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -377,10 +377,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-devops-cloud",
+      "name": "agyb-af-devops-cloud",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-devops-cloud"
+        "path": "./plugins/agentforge-bundle-af-devops-cloud"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -389,10 +389,10 @@
       "category": "Specialized Product Plugins"
     },
     {
-      "name": "agyb-aas-marketing-seo-growth",
+      "name": "agyb-af-marketing-seo-growth",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-marketing-seo-growth"
+        "path": "./plugins/agentforge-bundle-af-marketing-seo-growth"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -401,10 +401,10 @@
       "category": "Specialized Product Plugins - Next Wave"
     },
     {
-      "name": "agyb-aas-automation-builder",
+      "name": "agyb-af-automation-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-automation-builder"
+        "path": "./plugins/agentforge-bundle-af-automation-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -413,10 +413,10 @@
       "category": "Specialized Product Plugins - Next Wave"
     },
     {
-      "name": "agyb-aas-observability-ir",
+      "name": "agyb-af-observability-ir",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-observability-ir"
+        "path": "./plugins/agentforge-bundle-af-observability-ir"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -425,10 +425,10 @@
       "category": "Specialized Product Plugins - Next Wave"
     },
     {
-      "name": "agyb-aas-python-api-builder",
+      "name": "agyb-af-python-api-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-python-api-builder"
+        "path": "./plugins/agentforge-bundle-af-python-api-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -437,10 +437,10 @@
       "category": "Specialized Product Plugins - Next Wave"
     },
     {
-      "name": "agyb-aas-mobile-app-builder",
+      "name": "agyb-af-mobile-app-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-aas-mobile-app-builder"
+        "path": "./plugins/agentforge-bundle-af-mobile-app-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -452,7 +452,7 @@
       "name": "agyb-mobile-developer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-mobile-developer"
+        "path": "./plugins/agentforge-bundle-mobile-developer"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -464,7 +464,7 @@
       "name": "agyb-integration-apis",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-integration-apis"
+        "path": "./plugins/agentforge-bundle-integration-apis"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -476,7 +476,7 @@
       "name": "agyb-architecture-design",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-architecture-design"
+        "path": "./plugins/agentforge-bundle-architecture-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -488,7 +488,7 @@
       "name": "agyb-ddd-evented-architecture",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-ddd-evented-architecture"
+        "path": "./plugins/agentforge-bundle-ddd-evented-architecture"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -500,7 +500,7 @@
       "name": "agyb-automation-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-automation-builder"
+        "path": "./plugins/agentforge-bundle-automation-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -512,7 +512,7 @@
       "name": "agyb-revops-crm-automation",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-revops-crm-automation"
+        "path": "./plugins/agentforge-bundle-revops-crm-automation"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -524,7 +524,7 @@
       "name": "agyb-commerce-payments",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-commerce-payments"
+        "path": "./plugins/agentforge-bundle-commerce-payments"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -536,7 +536,7 @@
       "name": "agyb-odoo-erp",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-odoo-erp"
+        "path": "./plugins/agentforge-bundle-odoo-erp"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -548,7 +548,7 @@
       "name": "agyb-azure-ai-cloud",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-azure-ai-cloud"
+        "path": "./plugins/agentforge-bundle-azure-ai-cloud"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -560,7 +560,7 @@
       "name": "agyb-expo-react-native",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-expo-react-native"
+        "path": "./plugins/agentforge-bundle-expo-react-native"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -572,7 +572,7 @@
       "name": "agyb-apple-platform-design",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-apple-platform-design"
+        "path": "./plugins/agentforge-bundle-apple-platform-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -584,7 +584,7 @@
       "name": "agyb-makepad-builder",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-makepad-builder"
+        "path": "./plugins/agentforge-bundle-makepad-builder"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -596,7 +596,7 @@
       "name": "agyb-seo-specialist",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-seo-specialist"
+        "path": "./plugins/agentforge-bundle-seo-specialist"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -608,7 +608,7 @@
       "name": "agyb-documents-presentations",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-documents-presentations"
+        "path": "./plugins/agentforge-bundle-documents-presentations"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -620,7 +620,7 @@
       "name": "agyb-oss-maintainer",
       "source": {
         "source": "local",
-        "path": "./plugins/antigravity-bundle-oss-maintainer"
+        "path": "./plugins/agentforge-bundle-oss-maintainer"
       },
       "policy": {
         "installation": "AVAILABLE",

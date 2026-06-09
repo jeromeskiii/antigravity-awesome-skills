@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-python-api-builder",
+  "version": "13.0.0",
+  "description": "Install the \"AF Python API Builder\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-python-api-builder",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF Python API Builder",
+    "shortDescription": "Specialized Product Plugins - Next Wave · 8 curated skills",
+    "longDescription": "Python developers building APIs, services, and tests. Covers Python Pro, Python Patterns, and 6 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins - Next Wave",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}

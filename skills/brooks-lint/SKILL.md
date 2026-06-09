@@ -66,8 +66,8 @@ Brooks Lint applies each book's core principles as a review lens:
 # Install via Claude Code plugin marketplace
 # Search: "brooks-lint" in Claude Code > Extensions
 
-# Or install via NPX (Antigravity)
-npx antigravity-awesome-skills --claude
+# Or install via NPX (AgentForge)
+npx agentforge-skills --claude
 # Then invoke: @brooks-lint
 ```
 

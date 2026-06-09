@@ -13,8 +13,8 @@ Internal links:
 
 External links:
 - Sample only; not fetched by this local validator.
-- https://api.star-history.com/image?repos=sickn33/antigravity-awesome-skills&style=landscape1
-- https://api.star-history.com/svg?repos=sickn33/antigravity-awesome-skills&type=date&legend=top-left
+- https://api.star-history.com/image?repos=sickn33/agentforge-skills&style=landscape1
+- https://api.star-history.com/svg?repos=sickn33/agentforge-skills&type=date&legend=top-left
 - https://aws.amazon.com/blogs/publicsector/transform-devops-practice-with-kiro-ai-powered-agents/
 - https://book.hacktricks.xyz/
 - https://buymeacoffee.com/sickn33

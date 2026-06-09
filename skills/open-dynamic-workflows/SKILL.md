@@ -63,10 +63,10 @@ npm run odw -- start
 npm run odw -- run --prompt "refactor the auth module and add tests"
 ```
 
-### Example 2: Use the Codex/Antigravity skill bridge
+### Example 2: Use the Codex/AgentForge skill bridge
 
 ```bash
-# ODW ships a SKILL.md + daemon bridge consumed by Codex / Antigravity.
+# ODW ships a SKILL.md + daemon bridge consumed by Codex / AgentForge.
 # Start the daemon, then run a saved orchestration script through it:
 npm run odw -- start
 npm run odw -- run --script examples/workflows/studio-prime.workflow.js --cwd .

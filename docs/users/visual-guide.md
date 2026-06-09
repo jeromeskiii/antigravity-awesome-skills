@@ -28,7 +28,7 @@
 ## Repository Structure (Visual)
 
 ```
-antigravity-awesome-skills/
+agentforge-skills/
 │
 ├── 📄 README.md                         ← Overview and quick start
 ├── 📄 CONTRIBUTING.md                  ← Contributor workflow
@@ -183,7 +183,7 @@ antigravity-awesome-skills/
 ┌─────────────────────────────────────────┐
 │ Terminal                                │
 ├─────────────────────────────────────────┤
-│ $ npx antigravity-awesome-skills        │
+│ $ npx agentforge-skills        │
 │                                         │
 │ ✓ Installing to                         │
 │   ~/.agents/skills/                     │
@@ -434,7 +434,7 @@ START HERE
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
 │  📥 INSTALL                                                 │
-│  npx antigravity-awesome-skills                             │
+│  npx agentforge-skills                             │
 │                                                             │
 │  🎯 USE                                                     │
 │  @skill-name [your request]                                 │

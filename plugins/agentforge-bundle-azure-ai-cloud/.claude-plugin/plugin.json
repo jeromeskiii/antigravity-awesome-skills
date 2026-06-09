@@ -1,0 +1,19 @@
+{
+  "name": "agentforge-bundle-azure-ai-cloud",
+  "version": "13.0.0",
+  "description": "Editorial \"Azure AI & Cloud\" bundle for Claude Code from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "bundle",
+    "azure-ai-cloud",
+    "agentforge-skills"
+  ]
+}

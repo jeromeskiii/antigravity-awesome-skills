@@ -8,7 +8,7 @@ const { resolveSafeRealPath } = require("../lib/symlink-safety");
 const { listSkillIdsRecursive, readSkill } = require("../lib/skill-utils");
 const packageMetadata = require("../../package.json");
 
-const REPO = "https://github.com/sickn33/antigravity-awesome-skills.git";
+const REPO = "https://github.com/sickn33/agentforge-skills.git";
 const HOME = process.env.HOME || process.env.USERPROFILE || "";
 const INSTALL_MANIFEST_FILE = ".antigravity-install-manifest.json";
 const DEFAULT_RELEASE_REF = packageMetadata.version ? `v${packageMetadata.version}` : null;
@@ -150,9 +150,9 @@ function getTargets(opts) {
 
 function printHelp() {
   console.log(`
-antigravity-awesome-skills — installer
+agentforge-skills — installer
 
-  npx antigravity-awesome-skills [install] [options]
+  npx agentforge-skills [install] [options]
 
   Shallow-clones the skills repo into your agent's skills directory.
 
@@ -172,16 +172,16 @@ Options:
   --tag <tag>      Clone this tag or branch (e.g. v4.6.0, main)
 
 Examples:
-  npx antigravity-awesome-skills
-  npx antigravity-awesome-skills --cursor
-  npx antigravity-awesome-skills --kiro
-  npx antigravity-awesome-skills --antigravity
-  npx antigravity-awesome-skills --agy
-  npx antigravity-awesome-skills --path .agents/skills --category development,backend --risk safe,none
-  npx antigravity-awesome-skills --path .agents/skills --tags debugging,typescript-legacy-
-  npx antigravity-awesome-skills --version 4.6.0
-  npx antigravity-awesome-skills --path ./my-skills
-  npx antigravity-awesome-skills --claude --codex    Install to multiple targets
+  npx agentforge-skills
+  npx agentforge-skills --cursor
+  npx agentforge-skills --kiro
+  npx agentforge-skills --antigravity
+  npx agentforge-skills --agy
+  npx agentforge-skills --path .agents/skills --category development,backend --risk safe,none
+  npx agentforge-skills --path .agents/skills --tags debugging,typescript-legacy-
+  npx agentforge-skills --version 4.6.0
+  npx agentforge-skills --path ./my-skills
+  npx agentforge-skills --claude --codex    Install to multiple targets
 `);
 }
 
@@ -571,7 +571,7 @@ function getPostInstallMessages(targets, selectors = buildInstallSelectors({})) 
     messages.push(baseMessage);
     if (!hasInstallSelectors(selectors)) {
       messages.push(
-        "Example: npx antigravity-awesome-skills --path .agents/skills --category development,backend --risk safe,none",
+        "Example: npx agentforge-skills --path .agents/skills --category development,backend --risk safe,none",
       );
     }
   }

@@ -6,7 +6,7 @@ source: community
 date_added: "2026-03-07"
 ---
 
-# Antigravity UI & Motion Design Expert
+# AgentForge UI & Motion Design Expert
 
 ## When to Use
 - You are building a highly interactive web interface with spatial depth, glassmorphism, and motion-heavy UI.
@@ -26,7 +26,7 @@ When asked to build or generate UI components, default to the following stack un
 - **Animation:** GSAP (GreenSock) + ScrollTrigger for scroll-linked motion
 - **3D Elements:** React Three Fiber (R3F) or CSS 3D Transforms (`rotateX`, `rotateY`, `perspective`)
 
-## 📐 Design Principles (The "Antigravity" Vibe)
+## 📐 Design Principles (The "AgentForge" Vibe)
 
 - **Weightlessness:** UI cards and elements should appear to float. Use layered, soft, diffused drop-shadows (e.g., `box-shadow: 0 20px 40px rgba(0,0,0,0.05)`).
 - **Spatial Depth:** Utilize Z-axis layering. Backgrounds should feel deep, and foreground elements should pop out using CSS `perspective`.

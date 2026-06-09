@@ -2,9 +2,9 @@
 
 如果您正在 GitHub 上评估 **Gemini CLI 技能**，这个仓库是一个强大的广泛起点：可安装的技能、广泛的覆盖面，以及首日使用的清晰入门指南。
 
-Antigravity Awesome Skills 通过 `.gemini/skills/` 路径支持 Gemini CLI，并结合了通用工程剧本与针对 AI 系统、集成、基础设施、测试、产品和增长的专业技能。
+AgentForge Skills 通过 `.gemini/skills/` 路径支持 Gemini CLI，并结合了通用工程剧本与针对 AI 系统、集成、基础设施、测试、产品和增长的专业技能。
 
-## 如何在 Gemini CLI 中使用 Antigravity Awesome Skills
+## 如何在 Gemini CLI 中使用 AgentForge Skills
 
 安装到 Gemini 技能路径，然后要求 Gemini 一次将一个技能应用于特定任务。当您保持活跃集较小并为面前的工作选择清晰的工作流导向技能时，效果最佳。
 
@@ -18,7 +18,7 @@ Antigravity Awesome Skills 通过 `.gemini/skills/` 路径支持 Gemini CLI，�
 ## 安装 Gemini CLI 技能
 
 ```bash
-npx antigravity-awesome-skills --gemini
+npx agentforge-skills --gemini
 ```
 
 ### 验证安装

@@ -33,7 +33,7 @@ function App(): React.ReactElement {
                 Plugins
               </Link>
               <a
-                href="https://github.com/sickn33/antigravity-awesome-skills"
+                href="https://github.com/sickn33/agentforge-skills"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--stroke-subtle)] bg-[var(--surface-elevated)] px-3 py-2 text-sm font-medium text-[var(--text-secondary)] shadow-[var(--shadow-soft)] transition-all duration-[var(--motion-fast)] ease-[var(--motion-ease)] hover:border-[var(--accent-border)] hover:text-[var(--text-primary)] hover:shadow-[var(--shadow-medium)]"

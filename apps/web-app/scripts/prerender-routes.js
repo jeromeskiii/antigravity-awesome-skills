@@ -11,24 +11,24 @@ const SKILLS_PATH = path.join(PUBLIC_DIR, 'skills.json');
 
 const HOME_CATALOG_COUNT_FALLBACK = 1525;
 const PRERENDER_SOCIAL_IMAGE = 'social-card.svg';
-const SITE_NAME = 'Antigravity Awesome Skills';
-const REPOSITORY_URL = 'https://github.com/sickn33/antigravity-awesome-skills';
-const HOSTED_CATALOG_URL = 'https://sickn33.github.io/antigravity-awesome-skills/';
+const SITE_NAME = 'AgentForge Skills';
+const REPOSITORY_URL = 'https://github.com/sickn33/agentforge-skills';
+const HOSTED_CATALOG_URL = 'https://sickn33.github.io/agentforge-skills/';
 const FAQ_ITEMS = [
   {
-    question: 'What is Antigravity Awesome Skills?',
+    question: 'What is AgentForge Skills?',
     answer:
-      'Antigravity Awesome Skills is an installable GitHub library of 1,525+ reusable SKILL.md playbooks for AI coding assistants. It supports Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and related hosts through direct skill installs, specialized plugins, bundles, workflows, and a searchable catalog.',
+      'AgentForge Skills is an installable GitHub library of 1,525+ reusable SKILL.md playbooks for AI coding assistants. It supports Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and related hosts through direct skill installs, specialized plugins, bundles, workflows, and a searchable catalog.',
   },
   {
-    question: 'How do I install Antigravity Awesome Skills?',
+    question: 'How do I install AgentForge Skills?',
     answer:
-      'Install the library with npx antigravity-awesome-skills. Use tool-specific flags such as --codex, --cursor, --gemini, --claude, or --antigravity when you want the installer to target a specific skills directory already used by your assistant runtime.',
+      'Install the library with npx agentforge-skills. Use tool-specific flags such as --codex, --cursor, --gemini, --claude, or --antigravity when you want the installer to target a specific skills directory already used by your assistant runtime.',
   },
   {
-    question: 'What are AAS specialized plugins?',
+    question: 'What are AF specialized plugins?',
     answer:
-      'AAS specialized plugins are focused, domain-specific distributions of the skill library. They package relevant skills for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, and agent or MCP work so users can start with the right surface instead of activating the entire catalog.',
+      'AF specialized plugins are focused, domain-specific distributions of the skill library. They package relevant skills for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, and agent or MCP work so users can start with the right surface instead of activating the entire catalog.',
   },
   {
     question: 'How are plugins, bundles, and workflows different?',
@@ -180,7 +180,7 @@ function safeText(value) {
 function buildHomeMeta({ catalogCount, imageUrl, canonicalUrl }) {
   const visibleCount = Math.max(catalogCount, HOME_CATALOG_COUNT_FALLBACK);
   const formattedCount = visibleCount.toLocaleString('en-US');
-  const title = `Antigravity Awesome Skills | ${formattedCount}+ AI coding skills and plugins`;
+  const title = `AgentForge Skills | ${formattedCount}+ AI coding skills and plugins`;
   const description = `Explore ${formattedCount}+ installable agentic skills, specialized plugins, bundles, and workflows for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and other AI coding assistants.`;
   const catalogBaseUrl = canonicalUrl.replace(/\/$/, '');
   const sourceCodeEntity = {
@@ -192,7 +192,7 @@ function buildHomeMeta({ catalogCount, imageUrl, canonicalUrl }) {
     sameAs: [
       canonicalUrl,
       HOSTED_CATALOG_URL,
-      'https://www.npmjs.com/package/antigravity-awesome-skills',
+      'https://www.npmjs.com/package/agentforge-skills',
     ],
     mainEntityOfPage: canonicalUrl,
     codeRepository: REPOSITORY_URL,
@@ -250,8 +250,8 @@ function buildHomeMeta({ catalogCount, imageUrl, canonicalUrl }) {
         name: SITE_NAME,
         url: REPOSITORY_URL,
         sameAs: [
-          'https://x.com/AASkills_',
-          'https://www.npmjs.com/package/antigravity-awesome-skills',
+          'https://x.com/AgentForge_',
+          'https://www.npmjs.com/package/agentforge-skills',
           HOSTED_CATALOG_URL,
         ],
       },
@@ -339,10 +339,10 @@ function buildPluginsMeta({ pluginCount, imageUrl, canonicalUrl }) {
   const description = `Compare ${countLabel}specialized plugin packs for web apps, security, data analytics, documents, DevOps, QA, OSS maintenance, mobile apps, automation, and agent or MCP systems.`;
 
   return {
-    title: `AAS Specialized Plugins | ${countLabel}AI coding workflow packs`,
+    title: `AF Specialized Plugins | ${countLabel}AI coding workflow packs`,
     description,
     canonicalUrl,
-    ogTitle: 'AAS Specialized Plugins | AI coding workflow packs',
+    ogTitle: 'AF Specialized Plugins | AI coding workflow packs',
     ogDescription: description,
     ogImage: imageUrl,
     twitterCard: 'summary_large_image',
@@ -350,7 +350,7 @@ function buildPluginsMeta({ pluginCount, imageUrl, canonicalUrl }) {
       {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'AAS Specialized Plugins',
+        name: 'AF Specialized Plugins',
         description,
         url: canonicalUrl,
         isPartOf: {
@@ -361,7 +361,7 @@ function buildPluginsMeta({ pluginCount, imageUrl, canonicalUrl }) {
         },
         mainEntity: {
           '@type': 'ItemList',
-          name: 'AAS specialized plugin packs',
+          name: 'AF specialized plugin packs',
           numberOfItems: pluginCount,
         },
       },

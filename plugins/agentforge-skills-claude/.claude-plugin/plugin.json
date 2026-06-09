@@ -1,0 +1,19 @@
+{
+  "name": "agentforge-skills",
+  "version": "13.0.0",
+  "description": "Plugin-safe Claude Code distribution of AgentForge Skills with 1,493 supported skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "agentic-skills",
+    "plugin-safe",
+    "productivity"
+  ]
+}

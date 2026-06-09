@@ -67,7 +67,7 @@ readme = replaceOrWarn(
 
 readme = replaceOrWarn(
   readme,
-  /(# 🌌 Antigravity Awesome Skills:\s*)[\d,]+\+/,
+  /(# 🌌 AgentForge Skills:\s*)[\d,]+\+/,
   `$1${formatted}+`,
   "main title"
 );

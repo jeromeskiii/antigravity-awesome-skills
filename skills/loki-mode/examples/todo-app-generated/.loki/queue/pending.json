@@ -25,7 +25,9 @@
       "id": "task-002",
       "type": "eng-backend",
       "priority": 9,
-      "dependencies": ["task-001"],
+      "dependencies": [
+        "task-001"
+      ],
       "payload": {
         "action": "init-backend",
         "description": "Initialize backend with package.json, tsconfig.json, dependencies",
@@ -46,7 +48,9 @@
       "id": "task-003",
       "type": "eng-frontend",
       "priority": 9,
-      "dependencies": ["task-001"],
+      "dependencies": [
+        "task-001"
+      ],
       "payload": {
         "action": "init-frontend",
         "description": "Initialize frontend with Vite + React + TypeScript",
@@ -67,7 +71,9 @@
       "id": "task-004",
       "type": "eng-backend",
       "priority": 8,
-      "dependencies": ["task-002"],
+      "dependencies": [
+        "task-002"
+      ],
       "payload": {
         "action": "setup-database",
         "description": "Set up SQLite database connection and schema",
@@ -88,7 +94,9 @@
       "id": "task-005",
       "type": "eng-backend",
       "priority": 7,
-      "dependencies": ["task-004"],
+      "dependencies": [
+        "task-004"
+      ],
       "payload": {
         "action": "implement-api-get",
         "description": "Implement GET /api/todos endpoint",
@@ -109,7 +117,9 @@
       "id": "task-006",
       "type": "eng-backend",
       "priority": 7,
-      "dependencies": ["task-004"],
+      "dependencies": [
+        "task-004"
+      ],
       "payload": {
         "action": "implement-api-post",
         "description": "Implement POST /api/todos endpoint with validation",
@@ -130,7 +140,9 @@
       "id": "task-007",
       "type": "eng-backend",
       "priority": 7,
-      "dependencies": ["task-004"],
+      "dependencies": [
+        "task-004"
+      ],
       "payload": {
         "action": "implement-api-patch",
         "description": "Implement PATCH /api/todos/:id endpoint",
@@ -151,7 +163,9 @@
       "id": "task-008",
       "type": "eng-backend",
       "priority": 7,
-      "dependencies": ["task-004"],
+      "dependencies": [
+        "task-004"
+      ],
       "payload": {
         "action": "implement-api-delete",
         "description": "Implement DELETE /api/todos/:id endpoint",
@@ -172,7 +186,13 @@
       "id": "task-009",
       "type": "eng-frontend",
       "priority": 6,
-      "dependencies": ["task-003", "task-005", "task-006", "task-007", "task-008"],
+      "dependencies": [
+        "task-003",
+        "task-005",
+        "task-006",
+        "task-007",
+        "task-008"
+      ],
       "payload": {
         "action": "create-api-client",
         "description": "Create API client functions",
@@ -193,7 +213,9 @@
       "id": "task-010",
       "type": "eng-frontend",
       "priority": 5,
-      "dependencies": ["task-009"],
+      "dependencies": [
+        "task-009"
+      ],
       "payload": {
         "action": "create-hook",
         "description": "Implement useTodos custom hook",
@@ -214,7 +236,9 @@
       "id": "task-011",
       "type": "eng-frontend",
       "priority": 4,
-      "dependencies": ["task-010"],
+      "dependencies": [
+        "task-010"
+      ],
       "payload": {
         "action": "build-component",
         "description": "Build TodoForm component",
@@ -235,7 +259,9 @@
       "id": "task-012",
       "type": "eng-frontend",
       "priority": 4,
-      "dependencies": ["task-010"],
+      "dependencies": [
+        "task-010"
+      ],
       "payload": {
         "action": "build-component",
         "description": "Build TodoItem component",
@@ -256,7 +282,10 @@
       "id": "task-013",
       "type": "eng-frontend",
       "priority": 3,
-      "dependencies": ["task-011", "task-012"],
+      "dependencies": [
+        "task-011",
+        "task-012"
+      ],
       "payload": {
         "action": "build-component",
         "description": "Build TodoList component",
@@ -277,7 +306,9 @@
       "id": "task-014",
       "type": "eng-frontend",
       "priority": 3,
-      "dependencies": ["task-013"],
+      "dependencies": [
+        "task-013"
+      ],
       "payload": {
         "action": "build-component",
         "description": "Build EmptyState component",
@@ -298,7 +329,9 @@
       "id": "task-015",
       "type": "eng-frontend",
       "priority": 3,
-      "dependencies": ["task-012"],
+      "dependencies": [
+        "task-012"
+      ],
       "payload": {
         "action": "build-component",
         "description": "Build ConfirmDialog component",
@@ -319,7 +352,13 @@
       "id": "task-016",
       "type": "eng-frontend",
       "priority": 2,
-      "dependencies": ["task-011", "task-012", "task-013", "task-014", "task-015"],
+      "dependencies": [
+        "task-011",
+        "task-012",
+        "task-013",
+        "task-014",
+        "task-015"
+      ],
       "payload": {
         "action": "assemble-app",
         "description": "Assemble App.tsx with all components",
@@ -340,7 +379,9 @@
       "id": "task-017",
       "type": "eng-frontend",
       "priority": 2,
-      "dependencies": ["task-016"],
+      "dependencies": [
+        "task-016"
+      ],
       "payload": {
         "action": "add-styling",
         "description": "Add CSS styling (clean, minimal design)",
@@ -361,7 +402,10 @@
       "id": "task-018",
       "type": "eng-qa",
       "priority": 1,
-      "dependencies": ["task-016", "task-017"],
+      "dependencies": [
+        "task-016",
+        "task-017"
+      ],
       "payload": {
         "action": "e2e-test",
         "description": "Manual end-to-end testing of all features",

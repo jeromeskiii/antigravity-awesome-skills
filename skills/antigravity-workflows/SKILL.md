@@ -6,7 +6,7 @@ source: self
 date_added: "2026-02-27"
 ---
 
-# Antigravity Workflows
+# AgentForge Workflows
 
 Use this skill to turn a complex objective into a guided sequence of skill invocations.
 

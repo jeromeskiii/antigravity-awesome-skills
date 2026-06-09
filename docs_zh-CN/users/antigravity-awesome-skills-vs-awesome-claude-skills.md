@@ -1,25 +1,25 @@
-# Antigravity Awesome Skills 与 Awesome Claude Skills 的比较
+# AgentForge Skills 与 Awesome Claude Skills 的比较
 
-如果您正在比较 **Antigravity Awesome Skills** 和 **Awesome Claude Skills**,决定通常归结为广度与精选。
+如果您正在比较 **AgentForge Skills** 和 **Awesome Claude Skills**,决定通常归结为广度与精选。
 
 为澄清起见:许多人仍然称为 `awesome-claude-skills` 的仓库现在位于 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)。
 
 ## 简而言之
 
-- 如果您想要一个大型可安装库、广泛的工具覆盖和强大的入门支持,请选择 **Antigravity Awesome Skills**。
+- 如果您想要一个大型可安装库、广泛的工具覆盖和强大的入门支持,请选择 **AgentForge Skills**。
 - 如果您想要一个具有强大官方团队角度和更紧凑范围的精选列表,请选择 **VoltAgent Awesome Agent Skills**。
 
 ## 一目了然的比较
 
-| 标准 | Antigravity Awesome Skills | VoltAgent Awesome Agent Skills |
+| 标准 | AgentForge Skills | VoltAgent Awesome Agent Skills |
 | --- | --- | --- |
 | 最适合 | 广度、安装、多工具日常使用 | 精选发现和官方/社区亮点 |
 | 目录形状 | 带有捆绑包、工作流、文档和生成目录的大型可安装库 | 精选的 awesome-list 风格集合 |
-| 支持的工具 | Claude Code、Cursor、Codex CLI、Gemini CLI、Antigravity、Kiro、OpenCode、Copilot、更多 | Claude Code、Codex、Antigravity、Gemini CLI、Cursor、Copilot、OpenCode、Windsurf、更多 |
+| 支持的工具 | Claude Code、Cursor、Codex CLI、Gemini CLI、AgentForge、Kiro、OpenCode、Copilot、更多 | Claude Code、Codex、AgentForge、Gemini CLI、Cursor、Copilot、OpenCode、Windsurf、更多 |
 | 入门 | 安装文档、捆绑包、工作流、入门指南 | 精选的 README 和分类参考 |
 | 适合时 | 您想要一个仓库来安装和工作 | 您想要一个较小的列表来浏览和评估 |
 
-## 为什么选择 Antigravity Awesome Skills
+## 为什么选择 AgentForge Skills
 
 - 您想要一个既作为技能源又作为可安装工作库的单一 GitHub 仓库。
 - 您关心入门资产,如 [`bundles.md`](bundles.md)、[`workflows.md`](workflows.md) 和工具特定指南。

@@ -1,0 +1,33 @@
+{
+  "name": "agyb-af-agent-mcp-builder",
+  "version": "13.0.0",
+  "description": "Install the \"AF Agent & MCP Builder\" editorial skill bundle from AgentForge Skills.",
+  "author": {
+    "name": "sickn33 and contributors",
+    "url": "https://github.com/sickn33/agentforge-skills"
+  },
+  "homepage": "https://github.com/sickn33/agentforge-skills",
+  "repository": "https://github.com/sickn33/agentforge-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "bundle",
+    "af-agent-mcp-builder",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AF Agent & MCP Builder",
+    "shortDescription": "Specialized Product Plugins · 9 curated skills",
+    "longDescription": "Developers building agentic apps, MCP tools, RAG systems, and evaluation loops. Covers AI Agents Architect, Agent Evaluation, and 7 more skills.",
+    "developerName": "sickn33 and contributors",
+    "category": "Specialized Product Plugins",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sickn33/agentforge-skills",
+    "brandColor": "#111827"
+  }
+}
